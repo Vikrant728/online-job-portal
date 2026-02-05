@@ -1,12 +1,13 @@
 import React, { useState } from 'react'
 
 function SearchBar(props) {
-    const [jobCriteria, setJobCriteria] = useState({
-        title: "",
-        locaion: "",
-        experience: "",
-        type:""
-    })
+   const [jobCriteria, setJobCriteria] = useState({
+    title: "",
+    location: "",   // ✅ FIXED
+    experience: "",
+    type: ""
+})
+
 
     const handleChange = (e) => {
         setJobCriteria((prevState) => ({
